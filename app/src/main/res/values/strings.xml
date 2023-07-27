@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RecyclerVIewRepeat</string>
+    <string name="add_icon">Add icon</string>
+    <string name="next_item">Next item</string>
+    <string name="todo">TODO</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="done">Done</string>
+</resources>
